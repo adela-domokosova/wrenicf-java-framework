@@ -62,6 +62,10 @@
         </license>
     </licenses>
 
+    <properties>
+        <sonar.organization>adela-domokosova</sonar.organization>
+    </properties>
+
     <scm>
         <url>https://github.com/WrenSecurity/wrenicf-java-framework</url>
         <connection>scm:git:git://github.com/WrenSecurity/wrenicf-java-framework.git</connection>
